@@ -1,0 +1,254 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.opt-container {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    align-items: center;
+}
+
+.opt-container input {
+    width: 50px !important;
+    height: 50px !important;
+    border: 2px solid #e5e7eb !important;
+    border-radius: 8px !important;
+    text-align: center !important;
+    font-size: 18px !important;
+    font-weight: 600 !important;
+    color: #374151 !important;
+    background-color: white !important;
+    transition: all 0.2s ease !important;
+}
+
+.opt-container input:focus {
+    border-color: #f97316 !important;
+    box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.1) !important;
+    outline: none !important;
+}
+
+.opt-container input:disabled {
+    background-color: #f3f4f6 !important;
+    color: #9ca3af !important;
+    cursor: not-allowed !important;
+}
+
+@layer base {
+    html {
+        scroll-behavior: smooth;
+        -webkit-text-size-adjust: 100%;
+        -ms-text-size-adjust: 100%;
+    }
+
+    body {
+        font-feature-settings: "rlig" 1, "calt" 1;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+
+    * {
+        -webkit-tap-highlight-color: transparent;
+    }
+}
+
+@layer components {
+    .container-custom {
+        @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+    }
+
+    .btn-primary {
+        @apply bg-brand-500 hover:bg-brand-600 text-white font-semibold px-6 sm:px-8 py-3 sm:py-4 rounded-xl sm:rounded-2xl transition-all duration-200 hover:scale-105 active:scale-95 shadow-lg hover:shadow-xl text-sm sm:text-base;
+    }
+
+    .btn-secondary {
+        @apply bg-transparent hover:bg-brand-50 text-brand-700 border-2 border-brand-500 font-semibold px-6 sm:px-8 py-3 sm:py-4 rounded-xl sm:rounded-2xl transition-all duration-200 hover:scale-105 active:scale-95 text-sm sm:text-base;
+    }
+
+    .btn-ghost {
+        @apply bg-transparent hover:bg-brand-50 text-brand-700 font-semibold px-4 sm:px-6 py-2 sm:py-3 rounded-lg sm:rounded-xl transition-all duration-200 text-sm sm:text-base;
+    }
+
+    .card {
+        @apply bg-white rounded-xl sm:rounded-2xl shadow-lg border border-gray-100 p-6 sm:p-8;
+    }
+
+    .section-padding {
+        @apply py-12 sm:py-16 lg:py-24;
+    }
+
+    .mobile-section-padding {
+        @apply py-8 sm:py-12 lg:py-16;
+    }
+
+    .mobile-heading {
+        @apply text-2xl sm:text-3xl lg:text-4xl xl:text-5xl;
+    }
+
+    .mobile-subheading {
+        @apply text-lg sm:text-xl lg:text-2xl;
+    }
+
+    .mobile-text {
+        @apply text-sm sm:text-base lg:text-lg;
+    }
+
+    .mobile-container {
+        @apply px-4 sm:px-6 lg:px-8;
+    }
+
+    .mobile-grid {
+        @apply grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4;
+    }
+
+    .mobile-flex-col {
+        @apply flex flex-col sm:flex-row;
+    }
+
+    .mobile-gap {
+        @apply gap-4 sm:gap-6 lg:gap-8;
+    }
+
+    .mobile-margin {
+        @apply mb-6 sm:mb-8 lg:mb-12;
+    }
+
+    .mobile-padding {
+        @apply p-4 sm:p-6 lg:p-8;
+    }
+
+    .mobile-rounded {
+        @apply rounded-lg sm:rounded-xl lg:rounded-2xl;
+    }
+
+    .mobile-shadow {
+        @apply shadow-md sm:shadow-lg lg:shadow-xl;
+    }
+
+    .mobile-text-center {
+        @apply text-center sm:text-left lg:text-center;
+    }
+
+    .mobile-hidden {
+        @apply hidden sm:block;
+    }
+
+    .mobile-block {
+        @apply block sm:hidden;
+    }
+}
+
+/* Phone Input Styling */
+.phone-input-container {
+    width: 100% !important;
+}
+
+.phone-input-container input {
+    width: 100% !important;
+    height: 42px !important;
+    border: 1px solid #d1d5db !important;
+    border-radius: 8px !important;
+    padding-left: 48px !important;
+    font-size: 16px !important;
+    transition: all 0.2s ease !important;
+}
+
+.phone-input-container input:focus {
+    border-color: #f97316 !important;
+    box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.1) !important;
+    outline: none !important;
+}
+
+.phone-input-container .flag-dropdown {
+    border: 1px solid #d1d5db !important;
+    border-right: none !important;
+    border-radius: 8px 0 0 8px !important;
+    background: white !important;
+}
+
+.phone-input-container .flag-dropdown:hover {
+    background: #f9fafb !important;
+}
+
+.phone-input-container .flag-dropdown.open {
+    background: #f9fafb !important;
+}
+
+.phone-input-container .country-list {
+    border-radius: 8px !important;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05) !important;
+    border: 1px solid #d1d5db !important;
+    max-height: 200px !important;
+    overflow-y: auto !important;
+}
+
+.phone-input-container .country-list .country:hover {
+    background: #f97316 !important;
+    color: white !important;
+}
+
+@layer utilities {
+    .text-balance {
+        text-wrap: balance;
+    }
+
+    .safe-area-top {
+        padding-top: env(safe-area-inset-top);
+    }
+
+    .safe-area-bottom {
+        padding-bottom: env(safe-area-inset-bottom);
+    }
+
+    .touch-manipulation {
+        touch-action: manipulation;
+    }
+
+    .mobile-optimized {
+        -webkit-overflow-scrolling: touch;
+        overscroll-behavior: contain;
+    }
+
+    .line-clamp-1 {
+        overflow: hidden;
+        display: -webkit-box;
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 1;
+    }
+
+    .line-clamp-2 {
+        overflow: hidden;
+        display: -webkit-box;
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 2;
+    }
+}
+
+@media (max-width: 640px) {
+    .container-custom {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+
+    .section-padding {
+        padding-top: 2rem;
+        padding-bottom: 2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .container-custom {
+        padding-left: 0.75rem;
+        padding-right: 0.75rem;
+    }
+
+    .btn-primary,
+    .btn-secondary {
+        padding-left: 1rem;
+        padding-right: 1rem;
+        padding-top: 0.75rem;
+        padding-bottom: 0.75rem;
+        font-size: 0.875rem;
+    }
+}

@@ -1,0 +1,7 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="200" height="200" fill="#F3F4F6"/>
+<path d="M80 70C80 65.5817 83.5817 62 88 62H112C116.418 62 120 65.5817 120 70V80H80V70Z" fill="#D1D5DB"/>
+<path d="M70 80H130C134.418 80 138 83.5817 138 88V120C138 124.418 134.418 128 130 128H70C65.5817 128 62 124.418 62 120V88C62 83.5817 65.5817 80 70 80Z" fill="#9CA3AF"/>
+<circle cx="100" cy="104" r="8" fill="#6B7280"/>
+<text x="100" y="150" text-anchor="middle" fill="#6B7280" font-family="Arial, sans-serif" font-size="12">Food Item</text>
+</svg>
